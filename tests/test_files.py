@@ -8,7 +8,7 @@
 from types import SimpleNamespace
 
 import pytest
-from pymodbus.pdu.file_message import FileRecord
+from pymodbus.pdu import FileRecord
 
 from dawnpy_modbus.client import ModbusClient
 from dawnpy_modbus.console import ModbusConsole

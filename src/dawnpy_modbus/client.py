@@ -22,7 +22,7 @@ from typing import (
 
 from dawnpy.descriptor.support.utils import resolve_references
 from pymodbus.client import ModbusSerialClient
-from pymodbus.pdu.file_message import FileRecord
+from pymodbus.pdu import FileRecord
 
 if TYPE_CHECKING:
     from dawnpy.descriptor.client import ClientDescriptor
